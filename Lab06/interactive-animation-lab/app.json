@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "interactive-animation-lab",
+    "slug": "interactive-animation-lab",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": []
+  }
+}
