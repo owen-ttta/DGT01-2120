@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "accessible-themed-wallet",
+    "slug": "accessible-themed-wallet",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-system-ui",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/icon.png",
+          "imageWidth": 160,
+          "backgroundColor": "#F3F5FA",
+          "dark": {
+            "image": "./assets/icon.png",
+            "backgroundColor": "#10131C"
+          }
+        }
+      ]
+    ]
+  }
+}
