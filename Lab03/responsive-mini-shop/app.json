@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "responsive-mini-shop",
+    "slug": "responsive-mini-shop",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": []
+  }
+}
